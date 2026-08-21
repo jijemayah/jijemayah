@@ -1,6 +1,7 @@
 <h1 align="center">Hello! I am Jijemayah.</h1>
 <h3 align="center">I’m a 2nd-year Bachelor of Science in Computer Science student at Pamantasan ng Lungsod ng Maynila (PLM) and a DOST-SEI Merit Scholar. I’m passionate about technology and currently exploring software development, AI development, and game development. I’m actively looking to participate in hackathons and collaborative projects to gain hands-on experience, strengthen my technical skills, and learn from other developers. Outside Academics, I like games and arts. I am in a band, does theatre arts, and dances professionally. I like Competitive and MMORPG Games.</h3>
 
+<h2>Projects:</h2>
 - Our Hackathon piece, a powerful Intramuros travel app: [InTravel](https://github.com/chemy-sea/InTravel-Hackathon)
 
 <h3 align="left">Connect with me:</h3>
