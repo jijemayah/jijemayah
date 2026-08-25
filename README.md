@@ -2,9 +2,11 @@
 <h3 align="center">I’m a 2nd-year Bachelor of Science in Computer Science student at Pamantasan ng Lungsod ng Maynila (PLM) and a DOST-SEI Merit Scholar. I’m passionate about technology and currently exploring software development, AI development, and game development. I’m actively looking to participate in hackathons and collaborative projects to gain hands-on experience, strengthen my technical skills, and learn from other developers. Outside Academics, I like games and arts. I am in a band, does theatre arts, and dances professionally. I like Competitive and MMORPG Games.</h3>
 
 <h2>Projects:</h2>
-- Powerful Intramuros travel app, <a href= "https://github.com/chemy-sea/InTravel-Hackathon">InTravel</a>
-- Philippine Information/News Verifier, <a href= "https://github.com/Eunice-13/verify-ph">VerifyPH</a>
+<ul>
+  <li>Powerful Intramuros travel app, <a href= "https://github.com/chemy-sea/InTravel-Hackathon">InTravel</a></li>
+  <li>Philippine Information/News Verifier, <a href= "https://github.com/Eunice-13/verify-ph">VerifyPH</a></li>
 
+</ul>
 <hr>
 
 <h3 align="center">Connect with me:</h3>
