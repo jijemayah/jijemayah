@@ -4,7 +4,7 @@
 <h2>Projects:</h2>
 <ul>
   <li>Powerful Intramuros travel app, <a href= "https://github.com/chemy-sea/InTravel-Hackathon">InTravel</a></li>
-  <li>Philippine Information/News Verifier, <a href= "https://github.com/Eunice-13/verify-ph">VerifyPH</a></li>
+  <li>Philippine Information/News Verifier, <a href= "https://verify-ph.vercel.app">VerifyPH</a></li>
 
 </ul>
 <hr>
